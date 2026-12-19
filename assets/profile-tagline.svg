@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="76" viewBox="0 0 1000 76" role="img" aria-labelledby="t d">
+<title id="t">Meet Bhavsar — animated tagline</title><desc id="d">A neon terminal line that cycles through software, cybersecurity and applied AI themes.</desc>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2dd4bf"/><stop offset=".5" stop-color="#38bdf8"/><stop offset="1" stop-color="#a78bfa"/></linearGradient><filter id="glow"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<rect x="2" y="2" width="996" height="72" rx="16" fill="#0b1220" stroke="url(#g)" stroke-opacity=".55"/>
+<path d="M25 38h28" stroke="#2dd4bf" stroke-width="3" stroke-linecap="round"/><circle cx="25" cy="38" r="4" fill="#2dd4bf"><animate attributeName="opacity" values="1;.25;1" dur="1.8s" repeatCount="indefinite"/></circle>
+<g text-anchor="middle" font-family="Consolas,monospace" font-size="19" font-weight="600" letter-spacing="2" fill="url(#g)" filter="url(#glow)">
+<text x="520" y="45">BUILDING SOFTWARE THAT SOLVES REAL PROBLEMS<animate attributeName="opacity" values="1;1;0;0;0;1" keyTimes="0;.24;.32;.64;.9;1" dur="10s" repeatCount="indefinite"/></text>
+<text x="520" y="45" opacity="0">EXPLORING CYBERSECURITY AND APPLIED AI<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;.26;.34;.58;.66;1" dur="10s" repeatCount="indefinite"/></text>
+<text x="520" y="45" opacity="0">LEARNING BY SHIPPING AND ITERATING<animate attributeName="opacity" values="0;0;0;0;1;1;0" keyTimes="0;.58;.66;.68;.76;.92;1" dur="10s" repeatCount="indefinite"/></text>
+</g>
+<rect x="965" y="25" width="3" height="26" rx="1.5" fill="#67e8f9"><animate attributeName="opacity" values="1;0;1" dur=".8s" repeatCount="indefinite"/></rect>
+</svg>
