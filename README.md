@@ -59,18 +59,18 @@ I like taking ideas from rough prototypes to working systems: designing the flow
     </td>
   </tr>
 
-    <tr>
-      <td colspan="2" valign="top">
-        <a href="https://github.com/doog-listener/Quantum_QRC_Project"><img src="https://raw.githubusercontent.com/doog-listener/Quantum_QRC_Project/main/assets/qrc-hero.svg" width="100%" alt="Q-Fleet — AQVH 2025 Quantum Hackathon finalist project"/></a>
-        <h3>Q-Fleet — Quantum Reservoir Computing for Dynamic Routing</h3>
-        <p><img src="https://img.shields.io/badge/AQVH%202025-QUANTUM%20HACKATHON%20FINALIST-7c3aed?style=for-the-badge" alt="AQVH 2025 Quantum Hackathon finalist"/></p>
-        <p><strong>Collaborative project, co-developed with <a href="https://github.com/godly-raam">Rambabu Singh (@godly-raam)</a>.</strong></p>
-        <p>A hybrid quantum-classical research prototype exploring fixed-parameter Quantum Reservoir Computing for vehicle-routing re-planning, with classical readout, decoding and reproducible benchmark experiments.</p>
-        <p><strong>Python · Qiskit · FastAPI · OR-Tools · Quantum Reservoir Computing · VRP</strong></p>
-        <p><strong>Research status:</strong> Experimental results are mixed and do not establish quantum advantage. The checked-in benchmarks report that the strongest classical routing heuristics remain ahead; real quantum-hardware execution is future work.</p>
-        <a href="https://github.com/doog-listener/Quantum_QRC_Project">EXPLORE PROJECT ↗</a>
-      </td>
-    </tr>
+<tr>
+  <td colspan="2" valign="top">
+    <a href="https://github.com/doog-listener/Quantum_QRC_Project"><img src="https://raw.githubusercontent.com/doog-listener/Quantum_QRC_Project/main/assets/qrc-hero.svg" width="100%" alt="Q-Fleet — AQVH 2025 Quantum Hackathon finalist project"/></a>
+    <h3>Q-Fleet — Quantum Reservoir Computing for Dynamic Routing</h3>
+    <p><img src="https://img.shields.io/badge/AQVH%202025-QUANTUM%20HACKATHON%20FINALIST-7c3aed?style=for-the-badge" alt="AQVH 2025 Quantum Hackathon finalist"/></p>
+    <p><strong>Collaborative project, co-developed with <a href="https://github.com/godly-raam">Rambabu Singh (@godly-raam)</a>.</strong></p>
+    <p>A hybrid quantum-classical research prototype exploring fixed-parameter Quantum Reservoir Computing for vehicle-routing re-planning, with classical readout, decoding and reproducible benchmark experiments.</p>
+    <p><strong>Python · Qiskit · FastAPI · OR-Tools · Quantum Reservoir Computing · VRP</strong></p>
+    <p><strong>Research status:</strong> Experimental results are mixed and do not establish quantum advantage. The checked-in benchmarks report that the strongest classical routing heuristics remain ahead; real quantum-hardware execution is future work.</p>
+    <a href="https://github.com/doog-listener/Quantum_QRC_Project">EXPLORE PROJECT ↗</a>
+  </td>
+</tr>
   </table>
 
 ## ◈ MY TOOLKIT
