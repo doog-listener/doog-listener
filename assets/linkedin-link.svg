@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="96" viewBox="0 0 560 96" role="img" aria-labelledby="title desc">
+<title id="title">LinkedIn — Connect with Meet Bhavsar</title>
+<desc id="desc">Animated cyan and blue professional-network badge.</desc>
+<defs>
+  <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0" stop-color="#071729"/><stop offset="1" stop-color="#0b1b32"/></linearGradient>
+  <linearGradient id="line" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0" stop-color="#2dd4bf"/><stop offset=".5" stop-color="#38bdf8"/><stop offset="1" stop-color="#60a5fa"/><animate attributeName="x1" values="0%;100%;0%" dur="8s" repeatCount="indefinite"/><animate attributeName="x2" values="100%;0%;100%" dur="8s" repeatCount="indefinite"/></linearGradient>
+  <filter id="glow"><feGaussianBlur stdDeviation="3" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect x="2" y="2" width="556" height="92" rx="18" fill="url(#bg)" stroke="url(#line)" stroke-width="2"/>
+<rect x="18" y="17" width="62" height="62" rx="15" fill="#0a66c2" stroke="#7dd3fc" stroke-opacity=".65"/>
+<text x="49" y="60" text-anchor="middle" font-family="Arial,sans-serif" font-size="36" font-weight="700" fill="#fff">in</text>
+<text x="105" y="41" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" letter-spacing="2" fill="#e0f2fe">LINKEDIN</text>
+<text x="105" y="66" font-family="Consolas,monospace" font-size="12" letter-spacing="1.5" fill="#67e8f9">CONNECT  /  PROFESSIONAL NETWORK</text>
+<g filter="url(#glow)"><circle cx="514" cy="48" r="5" fill="#67e8f9"><animate attributeName="opacity" values=".25;1;.25" dur="2s" repeatCount="indefinite"/></circle><circle cx="534" cy="48" r="3" fill="#a78bfa"><animate attributeName="opacity" values="1;.2;1" dur="2.7s" repeatCount="indefinite"/></circle></g>
+<path d="M18 86H150l12-8h100" fill="none" stroke="url(#line)" stroke-opacity=".55"/>
+</svg>
