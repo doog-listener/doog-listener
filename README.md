@@ -68,10 +68,6 @@ I like taking ideas from rough prototypes to working systems: designing the flow
 
 <div align="center">
 
-[**VIEW LIVE CONTRIBUTION HISTORY ↗**](https://github.com/doog-listener?tab=overview&amp;from=2023-10-05&amp;to=2026-12-31)
-
-<sub>Contribution activity is shown by GitHub's native profile graph. External graph and trophy widgets are intentionally omitted so the profile does not depend on third-party image uptime.</sub>
-
 </div>
 
 ## ◈ CURRENTLY EXPLORING
