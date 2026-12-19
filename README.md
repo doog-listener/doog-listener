@@ -12,6 +12,20 @@
 
 </div>
 
+
+## ◈ CONNECT / FIND ME ONLINE
+
+<div align="center">
+  <a href="https://www.linkedin.com/in/meet-bhavsar-oops/"><img src="https://raw.githubusercontent.com/doog-listener/doog-listener/main/assets/linkedin-link.svg" width="48%" alt="LinkedIn — connect with Meet Bhavsar"/></a>
+  <a href="https://tryhackme.com/p/dooglistener"><img src="https://raw.githubusercontent.com/doog-listener/doog-listener/main/assets/tryhackme-link.svg" width="48%" alt="TryHackMe — view Meet Bhavsar's profile"/></a>
+</div>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/meet-bhavsar-oops/">LinkedIn ↗</a>
+  &nbsp; • &nbsp;
+  <a href="https://tryhackme.com/p/dooglistener">TryHackMe ↗</a>
+</p>
+
 ---
 
 ## ◈ WHO AM I?
@@ -64,10 +78,6 @@ I like taking ideas from rough prototypes to working systems: designing the flow
 <div align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=doog-listener&amp;show_icons=true&amp;hide_border=true&amp;theme=tokyonight&amp;rank_icon=github&amp;include_all_commits=true" alt="GitHub statistics"/>
   <img height="170" src="https://streak-stats.demolab.com?user=doog-listener&amp;theme=tokyonight&amp;hide_border=true&amp;ring=22d3ee&amp;fire=a78bfa&amp;currStreakLabel=22d3ee" alt="GitHub contribution streak"/>
-</div>
-
-<div align="center">
-
 </div>
 
 ## ◈ CURRENTLY EXPLORING
