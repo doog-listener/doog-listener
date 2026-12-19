@@ -43,35 +43,34 @@ I like taking ideas from rough prototypes to working systems: designing the flow
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/doog-listener/AegisSOC"><img src="https://img.shields.io/badge/01-AEGISSOC-0f766e?style=for-the-badge&amp;logo=shield&amp;logoColor=white" alt="AegisSOC"/></a>
+    <td width="33.33%" valign="top">
+      <a href="https://github.com/doog-listener/AegisSOC"><img src="https://img.shields.io/badge/01-AEGISSOC-0f766e?style=for-the-badge&amp;logo=shield&amp;logoColor=white" alt="Project 01 — AegisSOC"/></a>
       <h3>Multi-Vector Threat Triage</h3>
-      <p>Static inspection for Windows PE files, raster images, and PDFs, with a browser attachment-review extension for supported Gmail and WhatsApp Web flows.</p>
-      <p><strong>Python · FastAPI · ResNet-50 · Grad-CAM · Edge MV3</strong></p>
+      <p>Security inspection for Windows PE files, images, and PDFs, with browser-based attachment review for supported Gmail and WhatsApp Web workflows.</p>
+      <p><strong>Python · FastAPI · ResNet-50 · Grad-CAM</strong></p>
       <a href="https://aegis-soc-security.vercel.app/">LIVE DASHBOARD ↗</a>
+      <br/>
+      <a href="https://github.com/doog-listener/AegisSOC">SOURCE CODE ↗</a>
     </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/doog-listener/bank-campaign-quantum-pipeline"><img src="https://img.shields.io/badge/02-QUANTUM%20%2B%20CLASSICAL-6d28d9?style=for-the-badge&amp;logo=atom&amp;logoColor=white" alt="Quantum and classical pipeline"/></a>
+    <td width="33.33%" valign="top">
+      <a href="https://github.com/doog-listener/bank-campaign-quantum-pipeline"><img src="https://img.shields.io/badge/02-QUANTUM%20%2B%20CLASSICAL-6d28d9?style=for-the-badge&amp;logo=atom&amp;logoColor=white" alt="Project 02 — Bank Campaign Optimization"/></a>
       <h3>Bank Campaign Optimization</h3>
       <p>An auditable ML and optimization pipeline for customer ranking, constrained selection, and probability estimation, with classical baselines and QAOA experiments.</p>
       <p><strong>Python · ML · Optimization · Qiskit</strong></p>
       <a href="https://github.com/doog-listener/bank-campaign-quantum-pipeline">EXPLORE PROJECT ↗</a>
     </td>
+    <td width="33.33%" valign="top">
+      <a href="https://github.com/doog-listener/Quantum_QRC_Project"><img src="https://img.shields.io/badge/03-QUANTUM%20QRC-0891b2?style=for-the-badge&amp;logo=atom&amp;logoColor=white" alt="Project 03 — Quantum QRC"/></a>
+      <h3>Q-Fleet: Quantum Reservoir Computing</h3>
+      <p>A collaborative hybrid quantum-classical research prototype exploring fixed-parameter QRC for dynamic vehicle-routing re-planning.</p>
+      <p><strong>AQVH 2025 Quantum Hackathon Finalist</strong></p>
+      <p>Co-developed with <a href="https://github.com/godly-raam">Rambabu Singh (@godly-raam)</a>.</p>
+      <p><strong>Python · Qiskit · FastAPI · OR-Tools · VRP</strong></p>
+      <p><strong>Research note:</strong> Current benchmarks do not establish quantum advantage; classical routing heuristics remain ahead.</p>
+      <a href="https://github.com/doog-listener/Quantum_QRC_Project">EXPLORE PROJECT ↗</a>
+    </td>
   </tr>
-
-<tr>
-  <td colspan="2" valign="top">
-    <a href="https://github.com/doog-listener/Quantum_QRC_Project"><img src="https://raw.githubusercontent.com/doog-listener/Quantum_QRC_Project/main/assets/qrc-hero.svg" width="100%" alt="Q-Fleet — AQVH 2025 Quantum Hackathon finalist project"/></a>
-    <h3>Q-Fleet — Quantum Reservoir Computing for Dynamic Routing</h3>
-    <p><img src="https://img.shields.io/badge/AQVH%202025-QUANTUM%20HACKATHON%20FINALIST-7c3aed?style=for-the-badge" alt="AQVH 2025 Quantum Hackathon finalist"/></p>
-    <p><strong>Collaborative project, co-developed with <a href="https://github.com/godly-raam">Rambabu Singh (@godly-raam)</a>.</strong></p>
-    <p>A hybrid quantum-classical research prototype exploring fixed-parameter Quantum Reservoir Computing for vehicle-routing re-planning, with classical readout, decoding and reproducible benchmark experiments.</p>
-    <p><strong>Python · Qiskit · FastAPI · OR-Tools · Quantum Reservoir Computing · VRP</strong></p>
-    <p><strong>Research status:</strong> Experimental results are mixed and do not establish quantum advantage. The checked-in benchmarks report that the strongest classical routing heuristics remain ahead; real quantum-hardware execution is future work.</p>
-    <a href="https://github.com/doog-listener/Quantum_QRC_Project">EXPLORE PROJECT ↗</a>
-  </td>
-</tr>
-  </table>
+</table>
 
 ## ◈ MY TOOLKIT
 
